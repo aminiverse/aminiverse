@@ -1,7 +1,7 @@
 About Me
 
-I am an aspiring developer with limited programming experience.
+An aspiring developer with limited programming experience.
 
-I use this GitHub profile to share projects that come from ideas I find interesting.
+This GitHub profile is a place to share projects inspired by interesting ideas.
 
-I genuinely enjoy the process of creating, and most of my work currently takes shape through Vibe Coding.
+The creative process is something I genuinely enjoy, with most projects currently taking shape through Vibe Coding.
